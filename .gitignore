@@ -1,0 +1,10 @@
+*.venv
+axolotl/
+trl/
+LLMs-from-scratch/
+results/
+model_organism_results/
+my_finetuned_model/
+model_organism_checkpoint/
+private_docs/
+benchmarks/

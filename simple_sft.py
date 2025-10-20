@@ -76,8 +76,6 @@ trainer = SFTTrainer(
     model=model,
     train_dataset=dataset,
     peft_config=lora_config,
-    dataset_text_field="text",
-    max_seq_length=512,
     args=training_args,
 )
 
